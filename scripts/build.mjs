@@ -42,10 +42,10 @@ page('404/index.html', '문서 링크', documentLinks);
 page('_not-found/index.html', '문서 링크', documentLinks);
 
 for (const [slug, pdfPage] of [
-  ['come-back-home', 2],
+  ['come-back-home', 5],
   ['dev-hive', 7],
-  ['career-piggybank', 11],
-  ['design-qa-agent', null],
+  ['career-piggybank', 9],
+  ['design-qa-agent', 8],
 ]) {
   const destination = pdfPage ? `/portfolio.pdf#page=${pdfPage}` : '/portfolio.pdf';
   page(`projects/${slug}/index.html`, '포트폴리오 PDF', `<p><a href="${destination}">PDF 열기</a></p>`, { destination });

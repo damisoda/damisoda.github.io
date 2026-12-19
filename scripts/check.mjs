@@ -18,10 +18,10 @@ for (const file of ['portfolio.pdf', 'resume.pdf']) {
 }
 
 for (const [slug, page] of [
-  ['come-back-home', '#page=2'],
+  ['come-back-home', '#page=5'],
   ['dev-hive', '#page=7'],
-  ['career-piggybank', '#page=11'],
-  ['design-qa-agent', ''],
+  ['career-piggybank', '#page=9'],
+  ['design-qa-agent', '#page=8'],
 ]) {
   const html = read(`projects/${slug}/index.html`);
   assert.ok(html.includes(`0;url=/portfolio.pdf${page}`), slug);
